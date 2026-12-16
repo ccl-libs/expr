@@ -23,7 +23,7 @@ For more examples and API documentation, see [Usage Documentation](docs/usage.md
 
 ## Manual Integration
 
-Download [expr.h](https://github.com/DanielArndt0/expr/blob/main/include/expr.h) from the repository and add it to your project's include directory.
+Download [expr.h](https://github.com/ccl-libs/expr/blob/main/include/expr.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "expr.h"`. No separate compilation is required.
 
@@ -38,7 +38,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     expr
-    GIT_REPOSITORY https://github.com/DanielArndt0/expr.git
+    GIT_REPOSITORY https://github.com/ccl-libs/expr.git
     GIT_TAG v1.0.0
 )
 
